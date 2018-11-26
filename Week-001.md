@@ -4,7 +4,7 @@ Uradjeno:
 * Dodato prepoznavanje klika na poklon, ukoliko je igrac na dovoljno maloj udaljenosti
 * Uradjeno izometrijsko kretanje igraca
 
-Plan za sledecu nedelju:
+Plan za dalje:
 * Dodati inventori
 * Dodati kljuc kojim se otvaraju vrata
 * Uraditi koliziju igraca sa scenom i objektima na sceni
