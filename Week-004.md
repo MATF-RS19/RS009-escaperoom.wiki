@@ -12,4 +12,4 @@ Plan za sledecu nedelju:
 * Napraviti jedan dinamicki nivo
 
 Screenshot:
-![Third week screenshot](https://github.com/MATF-RS19/RS009-escaperoom/blob/master/Screenshots/Screenshot_003.png)
+![Fourth week screenshot](https://github.com/MATF-RS19/RS009-escaperoom/blob/master/Screenshots/Screenshot_003.png)
