@@ -1,6 +1,6 @@
 Uradjeno:
 * Dodata kolizija igraca sa scenom i objektima na sceni
-* Dodata 2 nova nivioa
+* Dodata 2 nova nivoa
 * Napravljeno ucitavanje nivoa i puzli iz json fajlova
 * Dodati json fajlovi za prva 3 nivoa i 3 puzle
 * Napravljen prenos neiskoriscenih predmeta iz igre kroz nivoe
