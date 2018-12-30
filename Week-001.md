@@ -10,4 +10,4 @@ Plan za sledecu nedelju:
 * Uraditi koliziju igraca sa scenom i objektima na sceni
 
 Screenshot:
-![Slika nakon prve nedelje](https://github.com/MATF-RS19/RS009-escaperoom/blob/master/Screenshots/firstScreenShot.png)
+![Slika nakon prve nedelje](https://github.com/MATF-RS19/RS009-escaperoom/blob/master/Screenshots/Screenshot_001.png)
